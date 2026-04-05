@@ -23,8 +23,7 @@ It helps users easily report waste locations, learn eco-friendly habits, and con
 
 ---
 
-## 💻 Installation & Setup
+## 🚀 How to Run
 
-1. Clone this repository:
-   ```bash
-   git clone https://github.com/NIKHIL5201/WasteLess.git
+1. Download or clone the repository
+2. Open index.html in any browser
